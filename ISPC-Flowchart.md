@@ -7,4 +7,4 @@ Modifications were made through out the course and different improvements were m
 
 The final flowchart is attached below:
  
-              <img width="575" alt="Flowchart" src="https://github.com/pluot0s/I4ET/assets/162128584/a495c2e5-6633-4fea-9f43-408b2e3e5227">
+<img width="575" alt="Flowchart" src="https://github.com/pluot0s/I4ET/assets/162128584/a495c2e5-6633-4fea-9f43-408b2e3e5227">
