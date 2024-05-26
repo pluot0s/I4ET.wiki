@@ -11,4 +11,5 @@ using blockchain technology by drafting smart contracts between client and our c
 
 ## **Our Team**
 
-![team i4et](https://github.com/pluot0s/I4ET/assets/162128584/9055d475-fa43-4013-81be-5d9b85439e65)
+![team i4et](https://github.com/pluot0s/I4ET/assets/162128584/9e29ab34-c8d3-4d54-b489-e91d8a9966aa)
+
