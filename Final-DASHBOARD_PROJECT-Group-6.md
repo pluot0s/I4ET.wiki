@@ -1,6 +1,7 @@
 The final operating Dashboard on Arduino Cloud is attached in the figure below:
 
 ![Dashboard](https://github.com/pluot0s/I4ET/assets/162128584/7e23e1b7-5aee-473e-969e-a6fe9938a92d)
+![dashboard2](https://github.com/pluot0s/I4ET/assets/162128584/fe4d2bc2-d5f6-45fa-b232-7e2049072e22)
 
 We use a total of 5 ESP's and sensors including waterlevel, ultrasonic, leds, and MPU. 
 
