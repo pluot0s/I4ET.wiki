@@ -10,3 +10,5 @@ solutions. Our company sells this product to clients all over the world and our 
 using blockchain technology by drafting smart contracts between client and our company. 
 
 ## **Our Team**
+
+![team i4et](https://github.com/pluot0s/I4ET/assets/162128584/9055d475-fa43-4013-81be-5d9b85439e65)
