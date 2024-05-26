@@ -6,7 +6,7 @@
 We are a company called Nautical and we provide services including ship design and ship 
 optimization along with ship stability solutions. At Nautical, we are a team of naval architects 
 specialized in the field of vessel performance analysis, adaptive stability systems and seakeeping 
-solutions. Our company sells this product to clients all over the world and our agreements are carried out 
+solutions. Our company sells products to clients all over the world and our agreements are carried out 
 using blockchain technology by drafting smart contracts between client and our company. 
 
 ## **Our Team**
