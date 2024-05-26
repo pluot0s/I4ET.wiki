@@ -31,7 +31,10 @@ The flowchart used for performing our operation is attached below:
 <img width="575" alt="Flowchart" src="https://github.com/pluot0s/I4ET/assets/162128584/d85db16a-e3b1-4583-aaf1-b347485ef318">
 
 The operating dashboard of our system is attached below:
+
+![dashboard2](https://github.com/pluot0s/I4ET/assets/162128584/a2f0321c-d04a-406d-b49a-649747f64c72)
 ![Dashboard](https://github.com/pluot0s/I4ET/assets/162128584/0ba94033-d623-4d9f-9fca-549b0a12975b)
+
 
 ## **Outcomes of this Project:**
 With installation of this system onboard results in optimized safety, the operation of ship stability system is optimized. We can make use of this system to optimized the trim of the vessel, that also results in decreasing the fuel consumption, thereby the operational cost and lower emissions. 
